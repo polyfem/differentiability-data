@@ -30,6 +30,7 @@
         {
             "state": 0,
             "type": "transient_integral",
+            "weight": 1e6,
             "integral_type": "uniform",
             "static_objective": {
                 "type": "target",
